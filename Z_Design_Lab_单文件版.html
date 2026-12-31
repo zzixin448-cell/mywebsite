@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Z Design Lab — AI 辅助设计、演示文稿与数字创意作品集。">
+  <title>Z Design Lab — 数字创意工作室</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080b18;color:#f3f5ff;font-family:"DM Sans","Noto Sans SC",sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.ambient{position:absolute;z-index:-1;filter:blur(90px);opacity:.22;border-radius:50%;pointer-events:none}.ambient-a{width:420px;height:420px;top:90px;right:-130px;background:#5140ed}.ambient-b{width:330px;height:330px;top:850px;left:-160px;background:#087fc5}.topbar{height:82px;padding:0 max(24px,calc((100vw - 1160px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:5;background:#080b18d9;backdrop-filter:blur(16px)}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:38px;height:38px;display:grid;place-items:center;border:1px solid #8177ff;border-radius:11px;font-size:23px;font-weight:900;letter-spacing:-3px;background:linear-gradient(145deg,#29245c,#10172b);box-shadow:0 0 28px #6655ff33}.brand-mark span,.accent{color:#8d82ff}.brand-name{font-size:12px;letter-spacing:2px;font-weight:700}.brand-name b{color:#8c83d9;font-weight:500}nav{display:flex;align-items:center;gap:35px;color:#a9afc7;font-size:13px}nav a:hover{color:white}.nav-cta{border:1px solid #4e4a83;border-radius:7px;padding:10px 15px;color:#fff}nav span{color:#a69cff;margin-left:7px}.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:24px}.hero{min-height:670px;display:grid;grid-template-columns:1fr 1fr;align-items:center;position:relative;padding-top:25px}.hero-copy{padding:50px 0 85px;position:relative;z-index:1}.eyebrow{font-size:10px;letter-spacing:2.2px;color:#8986c5;font-weight:700}.pulse{display:inline-block;width:7px;height:7px;border-radius:50%;background:#8e7dff;box-shadow:0 0 12px #8e7dff;margin-right:9px}.hero h1{font-size:clamp(48px,6vw,76px);line-height:1.16;letter-spacing:-3px;margin:26px 0 20px;font-weight:800}.hero h1 em,.contact-wrap h2 em{font-style:normal;background:linear-gradient(90deg,#9e91ff,#66c8ff);background-clip:text;color:transparent}.hero-lead{max-width:490px;color:#a8aec4;font-size:15px;line-height:2}.hero-actions{display:flex;gap:13px;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:23px;padding:13px 20px;border-radius:7px;font-size:13px;font-weight:700;transition:.2s;border:1px solid transparent;cursor:pointer}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(110deg,#6655db,#3b7ed7);box-shadow:0 8px 30px #5547d633;color:#fff}.ghost{border-color:#303653;color:#d6d9e9}.hero-meta{display:flex;align-items:center;gap:14px;color:#606984;font-size:9px;letter-spacing:1.6px;margin-top:60px}.hero-meta i{width:3px;height:3px;background:#7268b8;border-radius:50%}.hero-art{height:500px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid #8176ff33;border-radius:50%;transform:rotate(-25deg)}.orbit-one{width:380px;height:380px}.orbit-two{width:470px;height:245px;border-color:#5cb9ed30;transform:rotate(48deg)}.orbit-three{width:310px;height:470px;transform:rotate(63deg);border-color:#9b7bff25}.core{width:190px;height:190px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 25%,#4d56b4,#1a1c46 55%,#0d1228);border:1px solid #9d92ff80;box-shadow:0 0 80px #6559ff55,inset 0 0 35px #a6a0ff24;z-index:1}.core span{font-size:80px;line-height:1;font-weight:900;letter-spacing:-8px;text-shadow:0 0 30px #a9a1ff}.core small{font-size:8px;letter-spacing:2px;text-align:center;color:#b5b8ef;margin-top:10px}.float-card{position:absolute;border:1px solid #ffffff20;background:#11182dcc;backdrop-filter:blur(15px);border-radius:9px;padding:12px 15px;color:#aab3d0;font-size:8px;letter-spacing:1.4px;box-shadow:0 12px 40px #0005}.float-card b{color:#fff}.card-top{top:80px;right:2px}.mini-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#73d5d0;margin-right:8px}.card-bottom{bottom:78px;left:0;display:flex;align-items:center;gap:12px}.bars{display:flex;align-items:end;gap:3px;height:25px}.bars i{width:4px;border-radius:3px;background:linear-gradient(#9d8cff,#4db7e6);height:40%}.bars i:nth-child(2){height:85%}.bars i:nth-child(3){height:60%}.bars i:nth-child(4){height:100%}.spark{position:absolute;color:#9c91ff;font-size:25px}.spark-one{top:145px;left:48px}.spark-two{right:55px;bottom:130px}.hero-bottom{position:absolute;bottom:25px;left:0;right:0;display:flex;align-items:center;gap:15px;color:#69718e;font-size:9px;letter-spacing:2px}.hero-bottom .line{height:1px;background:#252b45;flex:1}.section{padding-top:115px;padding-bottom:115px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px;gap:30px}.section-heading h2{font-size:39px;letter-spacing:-1.5px;margin:8px 0 0}.section-heading>p{max-width:350px;color:#8991aa;font-size:13px;margin:0 0 5px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service-card{min-height:270px;padding:27px;border:1px solid #ffffff13;background:linear-gradient(145deg,#131a30,#0c1122);border-radius:11px;transition:.25s}.service-card:hover,.work-card:hover{transform:translateY(-5px);border-color:#7168c966}.service-icon{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:#24224e;color:#a69cff;font-size:23px;margin-bottom:25px}.service-no{font-size:9px;letter-spacing:1.6px;color:#777da0}.service-card h3{font-size:19px;margin:8px 0}.service-card p{font-size:12px;color:#929ab2;line-height:1.9;min-height:68px}.service-card>a{font-size:11px;color:#a9a0ff;font-weight:700}.service-card>a span{margin-left:8px}.work-section{background:linear-gradient(180deg,#0a0e1d,#0d1225 50%,#080b18);border-top:1px solid #ffffff09;border-bottom:1px solid #ffffff09}.work-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px}.work-card{border:1px solid #ffffff12;border-radius:11px;padding:12px;background:#11172a;transition:.25s}.work-large{grid-row:span 2}.mockup{height:245px;position:relative;overflow:hidden;border-radius:6px}.slide-mock{height:380px;background:linear-gradient(130deg,#121b38,#20215b 55%,#172e4a);padding:25px}.mock-top,.mock-foot{display:flex;justify-content:space-between;color:#a9b9d5;font-size:8px;letter-spacing:1.5px}.mock-title{position:absolute;left:34px;top:100px;font-size:44px;line-height:1.08;font-weight:800;letter-spacing:-2px;z-index:2}.mock-title em{font-style:normal;color:#86c9f5}.mock-lines{position:absolute;left:35px;bottom:68px;display:grid;gap:6px}.mock-lines i{height:3px;width:105px;background:#8b9cbd55}.mock-lines i:nth-child(2){width:78px}.mock-sphere{position:absolute;width:230px;height:230px;border-radius:50%;right:-30px;bottom:15px;background:radial-gradient(circle at 32% 28%,#b1baff,#6664c9 22%,#20265c 63%,#0a1028 70%);box-shadow:0 0 50px #7a8cff55}.mock-foot{position:absolute;bottom:18px;left:25px}.poster-mock{background:linear-gradient(145deg,#d4f1f1,#7f9fe8);color:#111a34;padding:20px}.poster-kicker{font-size:9px;letter-spacing:2px;font-weight:800;position:relative;z-index:2}.poster-shape{position:absolute;width:180px;height:180px;border-radius:50%;background:linear-gradient(140deg,#f7a5d0,#6d62d8);right:-18px;top:22px;box-shadow:inset -20px -15px 30px #24245b55}.poster-title{position:absolute;left:22px;bottom:43px;font-size:34px;line-height:1;font-weight:900;letter-spacing:-1px;z-index:2}.poster-title em{font-style:normal;color:#5849bb}.poster-foot{position:absolute;bottom:15px;left:22px;font-size:7px;letter-spacing:1px}.web-mock{background:#d8d9e2;color:#14182b;padding:17px}.web-nav{display:flex;justify-content:space-between;font-size:8px;letter-spacing:1px}.web-copy{position:absolute;left:25px;top:75px;z-index:2}.web-copy small{font-size:7px;letter-spacing:1.5px;color:#5c6480}.web-copy strong{display:block;font-size:31px;line-height:1.05;margin:8px 0 13px;letter-spacing:-1px}.web-pill{font-size:7px;background:#252c54;color:white;padding:7px 10px;border-radius:20px}.web-glow{position:absolute;width:150px;height:150px;border-radius:50%;right:20px;bottom:-40px;background:radial-gradient(circle at 30% 30%,#a0c9ff,#6e6ad2 55%,#25274f);filter:blur(1px)}.work-info{display:flex;align-items:center;justify-content:space-between;padding:13px 5px 5px}.work-info h3{font-size:13px;margin:0}.work-info p{font-size:10px;color:#818aa5;margin:3px 0 0}.work-arrow{color:#a69cff;font-size:19px}.demo-note{color:#727c98;font-size:10px;margin-top:18px}.demo-note span{color:#9e94ff;margin-right:6px}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ffffff1a}.process-item{padding:25px 20px 0 0;display:flex;gap:14px}.process-item>span{font-size:11px;color:#8f82ff;font-weight:700}.process-item h3{font-size:15px;margin:0 0 8px}.process-item p{font-size:11px;color:#8991aa;line-height:1.9;margin:0}.contact-section{padding:100px 0;background:radial-gradient(ellipse at 15% 50%,#25205a 0%,#11152d 40%,#0b1020 78%);border-top:1px solid #ffffff12}.contact-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}.contact-wrap h2{font-size:48px;line-height:1.2;letter-spacing:-2px;margin:20px 0}.contact-wrap>div>p{color:#a0a8c0;font-size:13px;max-width:380px;line-height:2}.brief-form{padding:26px;border:1px solid #ffffff20;background:#0b1024b8;border-radius:12px;display:grid;gap:17px}.brief-form label{display:grid;gap:7px;font-size:11px;color:#c4c9dc;font-weight:600}.brief-form input,.brief-form select,.brief-form textarea{width:100%;background:#111a32;border:1px solid #303a5b;border-radius:6px;padding:12px;color:#f4f5ff;font:inherit;font-size:12px;outline:none}.brief-form input:focus,.brief-form select:focus,.brief-form textarea:focus{border-color:#8276ee}.brief-form textarea{resize:vertical}.brief-form select option{background:#111a32}.submit-btn{width:100%}.form-hint{font-size:10px;color:#79839f;margin:0}.form-result{padding:13px;border:1px solid #6b61c7;border-radius:7px;background:#24204c;color:#e5e2ff;font-size:12px;white-space:pre-wrap}.footer{min-height:100px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#717b98;font-size:10px}.footer .brand{color:#fff}.footer .brand-mark{width:30px;height:30px;font-size:18px}.footer .brand-name{font-size:10px}
+@media(max-width:760px){.wrap{width:min(100% - 36px,560px)}.topbar{height:70px;padding:0 18px}.menu-toggle{display:block}nav{display:none;position:absolute;top:69px;left:0;right:0;background:#0d1225;padding:20px;flex-direction:column;gap:18px;border-bottom:1px solid #ffffff18}nav.open{display:flex}.hero{min-height:auto;grid-template-columns:1fr;padding-top:45px}.hero-copy{padding:25px 0 10px}.hero h1{font-size:53px}.hero-lead{font-size:13px}.hero-meta{margin-top:35px}.hero-art{height:360px;transform:scale(.78);margin:-5px -35px}.orbit-one{width:300px;height:300px}.orbit-two{width:360px;height:190px}.orbit-three{height:360px;width:240px}.core{width:150px;height:150px}.core span{font-size:65px}.card-top{top:35px;right:0}.card-bottom{bottom:35px;left:0}.hero-bottom{bottom:10px}.section{padding-top:78px;padding-bottom:78px}.section-heading{display:block;margin-bottom:28px}.section-heading h2{font-size:32px}.section-heading>p{margin-top:12px}.service-grid{grid-template-columns:1fr}.service-card{min-height:0}.service-card p{min-height:0}.work-grid{grid-template-columns:1fr}.work-large{grid-row:auto}.slide-mock{height:300px}.process-grid{grid-template-columns:1fr 1fr;row-gap:25px}.contact-section{padding:75px 0}.contact-wrap{grid-template-columns:1fr;gap:28px}.contact-wrap h2{font-size:42px}.footer{padding:22px 0;flex-wrap:wrap}.footer p{order:3;width:100%;margin:0}}
+@media(max-width:390px){.hero h1{font-size:45px}.hero-art{transform:scale(.68);margin:-30px -55px}.process-grid{grid-template-columns:1fr}.brief-form{padding:18px}}
+
+  </style>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Z Design Lab 首页">
+      <span class="brand-mark">Z<span>.</span></span>
+      <span class="brand-name">Z DESIGN <b>LAB</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开导航" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#services">服务</a><a href="#work">作品集</a><a href="#process">合作流程</a><a class="nav-cta" href="#contact">需求咨询 <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> INDEPENDENT DIGITAL CREATIVE STUDIO</div>
+        <h1>让创意拥有<br><em>更清晰的表达。</em></h1>
+        <p class="hero-lead">从演示文稿到视觉设计，用清晰的结构、细致的排版与 AI 辅助工作流，把想法变成有质感的数字作品。</p>
+        <div class="hero-actions"><a class="btn primary" href="#work">浏览作品 <span>↗</span></a><a class="btn ghost" href="#services">了解服务 <span>↓</span></a></div>
+        <div class="hero-meta"><span>DESIGN</span><i></i><span>CREATIVE</span><i></i><span>DEVELOPMENT</span></div>
+      </div>
+      <div class="hero-art" aria-label="抽象科技视觉装饰">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="core"><span>Z</span><small>IDEAS<br>INTO FORM</small></div>
+        <div class="float-card card-top"><span class="mini-dot"></span> CREATIVE SYSTEM <b>01</b></div>
+        <div class="float-card card-bottom"><span class="bars"><i></i><i></i><i></i><i></i></span><span>DESIGN<br><b>IN MOTION</b></span></div>
+        <div class="spark spark-one">✳</div><div class="spark spark-two">✧</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="line"></span><span>01 — 04</span></div>
+    </section>
+
+    <section class="section wrap" id="services">
+      <div class="section-heading"><div><div class="eyebrow">WHAT WE CREATE</div><h2>数字创意服务<span class="accent">.</span></h2></div><p>围绕内容与视觉体验，提供轻量、实用、可编辑的数字设计支持。</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">▤</div><div class="service-no">01 / PRESENTATION</div><h3>演示文稿设计</h3><p>结构梳理、版式统一、图表呈现与视觉美化，让内容更容易被理解。</p><a href="#contact">了解需求 <span>↗</span></a></article>
+        <article class="service-card"><div class="service-icon">▧</div><div class="service-no">02 / GRAPHIC</div><h3>海报与视觉设计</h3><p>活动海报、宣传图、封面与社交媒体视觉素材，建立统一的视觉风格。</p><a href="#contact">了解需求 <span>↗</span></a></article>
+        <article class="service-card"><div class="service-icon">⌘</div><div class="service-no">03 / WEB</div><h3>网页与作品展示</h3><p>简洁响应式页面、个人作品集与信息展示页，兼顾桌面端和移动端。</p><a href="#contact">了解需求 <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="wrap">
+        <div class="section-heading"><div><div class="eyebrow">SELECTED CONCEPTS</div><h2>精选作品<span class="accent">.</span></h2></div><p>以下为首版概念展示卡片。后续可替换为真实原创案例与项目截图。</p></div>
+        <div class="work-grid">
+          <article class="work-card work-large"><div class="mockup slide-mock"><div class="mock-top"><span>FUTURE / 2027</span><span>01 — 08</span></div><div class="mock-title">Beyond<br><em>the Horizon.</em></div><div class="mock-lines"><i></i><i></i><i></i></div><div class="mock-sphere"></div><div class="mock-foot">STRATEGY · TECHNOLOGY · CULTURE</div></div><div class="work-info"><div><h3>未来趋势演示文稿</h3><p>Presentation / Concept Design</p></div><span class="work-arrow">↗</span></div></article>
+          <article class="work-card"><div class="mockup poster-mock"><div class="poster-kicker">CREATIVE<br>FESTIVAL 2027</div><div class="poster-shape"></div><div class="poster-title">MAKE<br>IT <em>MATTER.</em></div><div class="poster-foot">IDEAS CONNECT PEOPLE.</div></div><div class="work-info"><div><h3>创意活动主视觉</h3><p>Graphic / Poster</p></div><span class="work-arrow">↗</span></div></article>
+          <article class="work-card"><div class="mockup web-mock"><div class="web-nav"><b>STUDIO / 01</b><span>MENU +</span></div><div class="web-copy"><small>DESIGN WITH PURPOSE</small><strong>Shape<br>what's next.</strong><span class="web-pill">EXPLORE PROJECTS ↗</span></div><div class="web-glow"></div></div><div class="work-info"><div><h3>品牌展示网页</h3><p>Web / UI Concept</p></div><span class="work-arrow">↗</span></div></article>
+        </div>
+        <div class="demo-note"><span>ⓘ</span> 展示图形为网站内置 CSS 概念样稿，不代表已完成的客户项目。</div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="process">
+      <div class="section-heading"><div><div class="eyebrow">HOW IT WORKS</div><h2>清晰的合作流程<span class="accent">.</span></h2></div><p>先沟通需求，再确认范围；每一步都尽量透明、可追踪。</p></div>
+      <div class="process-grid">
+        <div class="process-item"><span>01</span><div><h3>提交需求</h3><p>说明项目目标、内容、参考风格与期望交付格式。</p></div></div>
+        <div class="process-item"><span>02</span><div><h3>评估与确认</h3><p>由监护人参与核实合作条件、价格、时间及适用规则。</p></div></div>
+        <div class="process-item"><span>03</span><div><h3>制作与反馈</h3><p>按已确认的范围制作，整理反馈并进行约定内的调整。</p></div></div>
+        <div class="process-item"><span>04</span><div><h3>验收与交付</h3><p>检查文件、格式和内容，确认后按约定方式交付。</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-wrap">
+        <div><div class="eyebrow">START A CONVERSATION</div><h2>有想法？<br><em>先聊聊需求。</em></h2><p>填写下面的演示表单，预览需求摘要。当前版本不会上传或保存个人资料，也不会自动创建订单或收款。</p></div>
+        <form id="briefForm" class="brief-form">
+          <label>项目类型<select id="projectType" required><option value="">请选择项目</option><option>PPT / 演示文稿</option><option>海报 / 视觉设计</option><option>网页 / 作品集</option><option>其他创意需求</option></select></label>
+          <label>项目简单描述<textarea id="projectDesc" rows="4" maxlength="500" placeholder="例如：需要一份介绍环保主题的 8 页演示文稿……" required></textarea></label>
+          <label>期望交付格式<input id="deliverable" maxlength="100" placeholder="例如：PPTX、PNG、网页文件"></label>
+          <button class="btn primary submit-btn" type="submit">预览需求摘要 <span>↗</span></button>
+          <p class="form-hint">请勿填写身份证号、住址、银行卡、密码或其他敏感个人信息。</p>
+          <div id="formResult" class="form-result" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">Z<span>.</span></span><span class="brand-name">Z DESIGN <b>LAB</b></span></a><p>Independent digital creative studio · Concept portfolio</p><span>© 2027 Z Design Lab</span></footer>
+  <script>
+const menuToggle = document.getElementById('menuToggle');
+const nav = document.getElementById('nav');
+menuToggle.addEventListener('click', () => {
+  const opened = nav.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', String(opened));
+  menuToggle.textContent = opened ? '✕' : '☰';
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.textContent = '☰';
+}));
+
+const form = document.getElementById('briefForm');
+const result = document.getElementById('formResult');
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const type = document.getElementById('projectType').value;
+  const desc = document.getElementById('projectDesc').value.trim();
+  const format = document.getElementById('deliverable').value.trim() || '未指定';
+  if (!type || !desc) return;
+  result.hidden = false;
+  result.textContent = `需求摘要（仅本页面预览）\n项目类型：${type}\n项目描述：${desc}\n交付格式：${format}\n\n当前为静态演示版本，内容没有发送给任何人，也没有保存到服务器。请由监护人确认合作与收款安排后，再启用正式的安全提交系统。`;
+});
+
+  </script>
+</body>
+</html>
